@@ -27,7 +27,9 @@
   <a href="https://github.com/playense/mobilefarm.ai/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/playense/mobilefarm.ai/total?color=16a36a"></a>
 </p>
 
-![A wall of real phones run by MobileFarm AI](docs/images/mobilefarm-ai-phone-farm-mac.jpg)
+![MobileFarm AI dashboard on a Mac: 16 iPhones and Android phones streaming live, with the AI agent running on three of them](docs/images/mobilefarm-ai-dashboard-16-phones.jpg)
+
+<p align="center"><sub>16 iPhones and Android phones on two Macs, live. The AI agent is working on three of them.</sub></p>
 
 ## What is MobileFarm AI?
 
@@ -70,8 +72,6 @@ Each [release](https://github.com/playense/mobilefarm.ai/releases) lists its ver
 - **Remote access.** Use the phones plugged into one Mac from your other Macs (Cloud plan).
 - **Teams.** Workspaces with Owner, Admin and Operator roles. Operators can be limited to chosen phones.
 - **Vault.** The agent follows your rules and never sees your passwords.
-
-![AI agents operating real phones](docs/images/mobilefarm-ai-agents-real-phones.jpg)
 
 ## Pricing
 
