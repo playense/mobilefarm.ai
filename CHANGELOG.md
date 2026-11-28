@@ -1,0 +1,22 @@
+# What's new in MobileFarm AI
+
+Downloads for every version are on the [releases page](https://github.com/playense/mobilefarm.ai/releases). The app shows an **Update** button when a new version is out.
+
+## 0.2.6 · November 28, 2026
+
+**iPhone screens**
+- Smoother, sharper iPhone streams, especially on Intel Macs. Large screens are scaled to a size the Mac can encode in real time, so frame rates stay up.
+- No more flicker or frozen frames on iPhones. A fresh full frame is sent at least every 2 seconds and right away when a viewer needs one.
+- A phone's tile no longer turns solid green while an AI agent is working on it.
+- The Mac catches up instantly when a viewer falls behind, instead of showing a broken picture.
+
+**AI agents**
+- Phone locking: while one agent is using a phone, no other agent can take it over. The tile shows who is using it.
+- AI command-line tools (Claude Code, Codex, Gemini CLI, Grok Build, Cursor CLI) installed on one Mac can drive phones plugged into another Mac on the same Wi-Fi. On the Cloud plan they also work from anywhere.
+- Command-line tools are marked **This Mac only**, so everyone in the workspace can see which Mac a tool belongs to. Agents connected with an API key work from any Mac.
+
+**Updates**
+- An **Update** button appears in the sidebar the moment a new version is published, and only then.
+
+**iPhone setup**
+- Signing with an App Store Connect API key now works on every Mac (fixes "could not set bundle id in plist").
