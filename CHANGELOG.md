@@ -2,6 +2,13 @@
 
 Downloads for every version are on the [releases page](https://github.com/playense/mobilefarm.ai/releases). The app shows an **Update** button when a new version is out.
 
+## 0.3.0 · November 28, 2026
+
+**iPhones with iOS 26 or older**
+- Taps recover by themselves: if an iPhone stops responding to touches while its screen still streams, the app restarts its control helper. You no longer need to unplug the phone.
+- Old taps are dropped: a tap stuck behind a slow one is skipped, so it can't land somewhere unexpected seconds later.
+- No more green screens: the iPhone video helper skips the empty frames an iPhone sometimes sends, which showed as a solid green screen.
+
 ## 0.2.9 · November 28, 2026
 
 **iPhone files**
