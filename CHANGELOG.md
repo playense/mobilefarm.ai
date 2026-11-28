@@ -2,6 +2,12 @@
 
 Downloads for every version are on the [releases page](https://github.com/playense/mobilefarm.ai/releases). The app shows an **Update** button when a new version is out.
 
+## 0.2.8 · November 28, 2026
+
+**MacBooks**
+- New: **Stay awake with the lid closed**, in **Settings → General → App** and the menu bar menu, on MacBooks that are hosts. Close the lid and the phones stay online. It's off by default, and macOS asks for your Mac password to turn it on or off.
+- It turns itself off when you switch it off, quit MobileFarm AI, or remove this Mac as a host. A MacBook that stays awake closed can get warm, so keep it on a desk and plugged in.
+
 ## 0.2.7 · November 28, 2026
 
 **Updates**
