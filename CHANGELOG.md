@@ -2,6 +2,20 @@
 
 Downloads for every version are on the [releases page](https://github.com/playense/mobilefarm.ai/releases). The app shows an **Update** button when a new version is out.
 
+## 0.2.7 · November 28, 2026
+
+**Updates**
+- The **Update** button now shows what's new before you download, with a **Download** button.
+- **Settings → General → App** shows your version and whether you're up to date, with **Check for updates**.
+- **Keep this Mac awake** is now in **Settings → General → App** too, on Macs that are hosts. It's on by default and keeps the Mac from sleeping while its phones are connected, so they stay online.
+
+**Phones**
+- Phones turned sideways keep a thin frame and normal corners in the grid, and fill the side panel's width.
+- A phone that an MCP app (like Cursor or Claude) or another Mac's AI command-line tool is using now shows **In use** with the app's name. Agents wait until it's free.
+
+**AI agents**
+- More reliable connections when an AI command-line tool on one Mac drives phones on another Mac on the same Wi-Fi.
+
 ## 0.2.6 · November 28, 2026
 
 **iPhone screens**
