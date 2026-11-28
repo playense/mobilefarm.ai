@@ -2,6 +2,16 @@
 
 Downloads for every version are on the [releases page](https://github.com/playense/mobilefarm.ai/releases). The app shows an **Update** button when a new version is out.
 
+## 0.3.1 · November 29, 2026
+
+**iPhones with iOS 26 or older**
+- If an iPhone still ignores taps after its control helper restarts, MobileFarm AI signs and installs a fresh copy by itself. Previously you had to plug the phone into another Mac to fix it.
+- The control helper restarts at most once every 5 minutes, so the picture no longer restarts on every tap while a phone is stuck.
+
+**Macs**
+- Adding a Mac that's already a host, for example to move it to another account, no longer takes it offline.
+- The add-iPhone window names this Mac, or says when this Mac isn't hosting phones.
+
 ## 0.3.0 · November 28, 2026
 
 **iPhones with iOS 26 or older**
