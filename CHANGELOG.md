@@ -2,6 +2,14 @@
 
 Downloads for every version are on the [releases page](https://github.com/playense/mobilefarm.ai/releases). The app shows an **Update** button when a new version is out.
 
+## 0.2.9 · November 28, 2026
+
+**iPhone files**
+- The **File Manager** now works on iPhones, with two folders:
+  - **MobileFarm**: send files from your Mac to the iPhone. They appear on the phone in **Files → On My iPhone → MobileFarm**, where they can be opened, shared or saved to Photos. You can also make folders, download and delete here.
+  - **Photos**: the photos and videos taken on the iPhone. Copy them to your Mac with one click. HEIC photos preview right in the app. Read only, as iOS allows.
+- iPhones already set up are signed again once, by themselves, to add the MobileFarm folder.
+
 ## 0.2.8 · November 28, 2026
 
 **MacBooks**
