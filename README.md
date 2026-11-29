@@ -77,7 +77,7 @@ Each [release](https://github.com/playense/mobilefarm.ai/releases) lists its ver
 
 | Plan | Price | What you get |
 |---|---|---|
-| **Lifetime** | $9 once | Unlimited Macs and phones, each used at its own Mac |
+| **Lifetime** | $29 once | Unlimited Macs and phones, each used at its own Mac |
 | **Cloud** | $9/month or $86.40/year | Everything in Lifetime, plus remote access (1 remote Mac and 5 remote phones included) |
 | **Agent / Agent Pro** | $12 or $30/month | More AI agent usage. Every plan includes a free allowance, and your own API key has no limit from us |
 
