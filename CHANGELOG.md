@@ -2,6 +2,18 @@
 
 Downloads for every version are on the [releases page](https://github.com/playense/mobilefarm.ai/releases). The app shows an **Update** button when a new version is out.
 
+## 0.3.2 · December 1, 2026
+
+**New look**
+- A new logo: two overlapping phones. The app icon shows it on a dark tile, and the menu bar icon matches.
+
+**Phones**
+- Phones turned sideways keep an upright tile in the grid, with the picture across the middle. The large phone view has a full-screen button.
+- No more green flicker on iPhones after rotating: half-drawn frames are skipped.
+
+**AI agents (MCP)**
+- New `push_file` tool: an agent can send a photo, video, document or .apk to a phone, from a web address, from the file's contents, or from a file on this Mac. Android photos and videos show up in the gallery; on iPhone, files land in Files → On My iPhone → MobileFarm.
+
 ## 0.3.1 · November 29, 2026
 
 **iPhones with iOS 26 or older**
