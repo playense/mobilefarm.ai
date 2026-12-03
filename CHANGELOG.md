@@ -2,6 +2,11 @@
 
 Downloads for every version are on the [releases page](https://github.com/playense/mobilefarm.ai/releases). The app shows an **Update** button when a new version is out.
 
+## 0.3.3 · December 4, 2026
+
+**Phones**
+- New Orientation lock under Actions: keep an Android phone in Portrait, Landscape, Portrait upside down or Landscape flipped no matter how it's held, or switch Auto-rotate back on. With Sync on, it applies to every selected phone. While a phone is locked, Android's floating rotate button is hidden.
+
 ## 0.3.2 · December 1, 2026
 
 **New look**
