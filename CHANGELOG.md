@@ -2,6 +2,12 @@
 
 Downloads for every version are on the [releases page](https://github.com/playense/mobilefarm.ai/releases). The app shows an **Update** button when a new version is out.
 
+## 0.3.4 · December 4, 2026
+
+**Phones**
+- Orientation lock now holds on every screen, including home screens and apps that only allow portrait. Before, the lock could be set but those screens stayed upright.
+- The Orientation button's icon turns with the phone, and its menu ticks the current setting. The old Rotate button is gone: Orientation does the job.
+
 ## 0.3.3 · December 4, 2026
 
 **Phones**
