@@ -2,6 +2,11 @@
 
 Downloads for every version are on the [releases page](https://github.com/playense/mobilefarm.ai/releases). The app shows an **Update** button when a new version is out.
 
+## 0.3.6 · December 5, 2026
+
+**Phones**
+- A phone's orientation lock shows the same on every computer: change it from one dashboard, or on the phone itself, and every other open dashboard updates its Orientation icon and menu within a few seconds.
+
 ## 0.3.5 · December 4, 2026
 
 **Phones**
