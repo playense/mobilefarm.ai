@@ -2,6 +2,15 @@
 
 Downloads for every version are on the [releases page](https://github.com/playense/mobilefarm.ai/releases). The app shows an **Update** button when a new version is out.
 
+## 0.3.5 · December 4, 2026
+
+**Phones**
+- Orientation lock tells you when a phone refuses it, instead of saying it's locked. OPPO, realme and OnePlus phones block the change until Settings → Developer options → Disable permission monitoring is on (on Xiaomi: USB debugging (Security settings)), and the message says so.
+- On Android 9 and older, the lock turns ordinary apps, but home screens and apps that only allow portrait stay upright.
+
+**Downloads**
+- The Mac app now downloads from GitHub Releases, which is faster.
+
 ## 0.3.4 · December 4, 2026
 
 **Phones**
