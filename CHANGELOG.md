@@ -2,6 +2,17 @@
 
 Downloads for every version are on the [releases page](https://github.com/playense/mobilefarm.ai/releases). The app shows an **Update** button when a new version is out.
 
+## 0.3.7 · December 13, 2026
+
+**Windows**
+- MobileFarm AI runs on Windows 10 and 11 (64-bit) with Android phones. iPhones and iPads connect to a Mac, and show up on your PC too.
+
+**Phones**
+- Pasting from your computer (⌘V or Ctrl+V) works on Android 6 and older. Those phones have no Paste key, so the text is typed in, and it is on the phone's clipboard too.
+- iPhones on iOS 27 show Asleep when their screen is off, and Wake turns the screen back on.
+- Wake never gets stuck on "Waking": if a phone doesn't answer within 15 seconds, it says so and you can try again.
+- A plugged-in Android phone that doesn't show up is picked up by itself: the app restarts its connection to the phones (up to 3 times).
+
 ## 0.3.6 · December 5, 2026
 
 **Phones**
