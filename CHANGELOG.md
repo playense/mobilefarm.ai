@@ -2,6 +2,15 @@
 
 Downloads for every version are on the [releases page](https://github.com/playense/mobilefarm.ai/releases). The app shows an **Update** button when a new version is out.
 
+## 0.3.8 · December 18, 2026
+
+**Phones**
+- New **Keep dark** in Actions (and Batch tools): an Android phone's own screen stays off while it streams, and you still see and control it in the app. It saves most of the power a phone uses, so phones that are always plugged in stop running flat. The computer remembers it for each phone and keeps the screen dark after restarts.
+- Your computer now tells MobileFarm when a plugged-in phone keeps losing charge, so you're warned before it runs out and switches off.
+
+**Windows**
+- Start at Login works again after updating from an early Windows version (it pointed at the app's old folder).
+
 ## 0.3.7 · December 13, 2026
 
 **Windows**
