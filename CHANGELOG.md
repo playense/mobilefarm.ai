@@ -2,6 +2,22 @@
 
 Downloads for every version are on the [releases page](https://github.com/playense/mobilefarm.ai/releases). The app shows an **Update** button when a new version is out.
 
+## 0.3.9 · December 24, 2026
+
+**New layout**
+- The agent chat is always open in a column on the left, the phones are in the middle and the large phone is on the right, with its actions in a list beside it.
+- Make the phones smaller or bigger with the zoom bar at the bottom of the phone list (it shows when the pointer is over the list), or Ctrl/⌘ + scroll.
+
+**Sign-in**
+- You stay signed in: a sign-in now lasts a year and renews itself each day you use MobileFarm (it ended after 14 days).
+- The sign-in window is never blank when the app starts before the internet is up: it loads the page again by itself.
+
+**Windows**
+- File Manager shows the folders and files on Android phones (it showed empty folders).
+
+**File Manager**
+- Size and date line up in their columns again, and a picture's preview fits its panel.
+
 ## 0.3.8 · December 18, 2026
 
 **Phones**
