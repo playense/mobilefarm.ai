@@ -2,6 +2,15 @@
 
 Downloads for every version are on the [releases page](https://github.com/playense/mobilefarm.ai/releases). The app shows an **Update** button when a new version is out.
 
+## 0.4.0 · December 27, 2026
+
+**AI agents (MCP)**
+- New `list_files` and `pull_file` tools: an agent can look through a phone's files and copy one off it. Pictures come back as images it can see, text files as text, other files (videos, PDFs, APKs) as a file up to 20 MB. On the local address, `save_to` saves the file straight to your computer, up to 2 GB.
+- `push_file` can fetch a file from another of your computers on the same network (for example, a build on your Mac sent to a phone plugged into your PC).
+
+**Phones**
+- Battery warnings only come for phones added to your account, and no longer count the charge a phone used while it was unplugged.
+
 ## 0.3.9 · December 24, 2026
 
 **New layout**
