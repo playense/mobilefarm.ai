@@ -58,7 +58,7 @@ Each [release](https://github.com/playense/mobilefarm.ai/releases) lists its ver
 
 1. **Mac:** open `MobileFarmAI-mac.dmg` and drag **MobileFarm AI** into **Applications**.
    **Windows:** run `MobileFarmAI-win.exe`. If Windows shows "Windows protected your PC", click **More info**, then **Run anyway**. The installer isn't code-signed yet; you can check the download against the SHA-256 on its release.
-2. Open the app and sign in with Google or your email.
+2. Open the app and sign in with Google or your email. If you signed up on [mobilefarm.ai](https://www.mobilefarm.ai/) and downloaded the app there, it signs in by itself the first time it opens: your browser opens for a moment to confirm it's you.
 3. Plug in your phones:
    - **Android** (any brand): turn on USB debugging. Connect over USB or Wi-Fi. No root needed.
    - **iPhone and iPad** (on a Mac): tap **Trust**, turn on Developer Mode, and sign once with your own Apple developer account (the app walks you through it).
