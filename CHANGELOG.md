@@ -2,6 +2,11 @@
 
 Downloads for every version are on the [releases page](https://github.com/playense/mobilefarm.ai/releases). The app shows an **Update** button when a new version is out.
 
+## 0.4.1 · December 28, 2026
+
+**Sign-in**
+- Signed up or signed in on mobilefarm.ai and downloaded the app there? The app now signs you in by itself the first time it opens: your browser opens for a moment, confirms it is you, and the app is ready. You can close that browser tab.
+
 ## 0.4.0 · December 27, 2026
 
 **AI agents (MCP)**
