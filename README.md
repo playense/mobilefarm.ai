@@ -73,7 +73,7 @@ Each [release](https://github.com/playense/mobilefarm.ai/releases) lists its ver
 - **QA automation.** Tests written in plain words run on every phone at the same time, with screenshots of failures. Real devices, not emulators.
 - **App research.** The agent explores apps (onboarding, pricing, checkout) and writes up findings.
 - **Bots.** Long-running agents with their own phones, instructions, routines and memory.
-- **MCP server.** Claude, ChatGPT, Cursor and other MCP apps can list phones, take screenshots, tap, type and open apps. Local address `http://127.0.0.1:8288/mcp`, or `https://api.mobilefarm.ai/mcp` from anywhere on the Cloud plan. Sign-in uses OAuth.
+- **MCP server.** Claude, ChatGPT, Cursor and other MCP apps can list phones, take screenshots, tap, type and open apps, and move files: `push_file` sends a file to a phone, `list_files` browses its folders and `pull_file` copies a file off it (pictures come back as images the AI can see; on the local address, `save_to` saves it straight to your computer). Local address `http://127.0.0.1:8288/mcp`, or `https://api.mobilefarm.ai/mcp` from anywhere on the Cloud plan. Sign-in uses OAuth.
 - **Remote access.** Use the phones plugged into one computer from your other Macs and PCs (Cloud plan).
 - **Teams.** Workspaces with Owner, Admin and Operator roles. Operators can be limited to chosen phones.
 - **Vault.** The agent follows your rules and never sees your passwords.
