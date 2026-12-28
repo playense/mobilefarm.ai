@@ -9,13 +9,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/playense/mobilefarm.ai/releases/latest/download/MobileFarmAI-mac.dmg"><b>⬇ Download for Mac</b></a>
-  ·
-  <a href="https://github.com/playense/mobilefarm.ai/releases/latest/download/MobileFarmAI-win.exe"><b>⬇ Download for Windows</b></a>
+  <a href="https://www.mobilefarm.ai/?get=mac"><b>⬇ Get MobileFarm AI for Mac or Windows</b></a>
   ·
   <a href="https://www.mobilefarm.ai/">Website</a>
   ·
-  <a href="https://github.com/playense/mobilefarm.ai/releases">All releases</a>
+  <a href="https://github.com/playense/mobilefarm.ai/releases">Release notes</a>
   ·
   <a href="CHANGELOG.md">What's new</a>
   ·
@@ -27,7 +25,6 @@
   <img alt="macOS 13 or later" src="https://img.shields.io/badge/macOS-13%2B-111">
   <img alt="Apple silicon and Intel" src="https://img.shields.io/badge/Apple%20silicon%20%2B%20Intel-universal-111">
   <img alt="Windows 10 and 11, 64-bit" src="https://img.shields.io/badge/Windows-10%20%2F%2011%20(64--bit)-111">
-  <a href="https://github.com/playense/mobilefarm.ai/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/playense/mobilefarm.ai/total?color=16a36a"></a>
 </p>
 
 ![MobileFarm AI dashboard on a Mac: 16 iPhones and Android phones streaming live, with the AI agent running on three of them](docs/images/mobilefarm-ai-dashboard-16-phones.jpg)
@@ -40,25 +37,25 @@ MobileFarm AI is a Mac and Windows app for running a **phone farm** or **real-de
 
 A built-in **AI agent** reads each screen and taps through apps from plain-language instructions, on demand or on a schedule. Teams use it for **mobile QA and app testing**, **device labs** and **app research**.
 
-This repository hosts the **official downloads and release notes**. The source code is private.
+This repository hosts the **release notes**. The source code is private.
 
 ## Download
 
 | | Mac | Windows |
 |---|---|---|
-| **Latest version** | [MobileFarmAI-mac.dmg](https://github.com/playense/mobilefarm.ai/releases/latest/download/MobileFarmAI-mac.dmg) | [MobileFarmAI-win.exe](https://github.com/playense/mobilefarm.ai/releases/latest/download/MobileFarmAI-win.exe) |
+| **Download** | [Sign up free and download](https://www.mobilefarm.ai/?get=mac) | [Sign up free and download](https://www.mobilefarm.ai/?get=windows) |
 | **Requirements** | macOS 13 Ventura or later, Apple silicon or Intel (one universal app) | Windows 10 or 11, 64-bit |
 | **Phones** | iPhone, iPad and Android | Android. iPhones and iPads plug into a Mac and show up on your PC too |
 | **Signed** | Developer ID signed and notarized by Apple | Not yet code-signed (see below) |
 | **Updates** | The app shows an **Update** button as soon as a new version is out | Same |
 
-Each [release](https://github.com/playense/mobilefarm.ai/releases) lists its version number, what's new, and the SHA-256 checksums of the downloads.
+Downloads need a free MobileFarm AI account: sign up or sign in at [mobilefarm.ai](https://www.mobilefarm.ai/) and click **Get MobileFarm AI**. Each [release](https://github.com/playense/mobilefarm.ai/releases) lists its version number, what's new, and the SHA-256 checksums of the downloads.
 
 ### Install
 
 1. **Mac:** open `MobileFarmAI-mac.dmg` and drag **MobileFarm AI** into **Applications**.
    **Windows:** run `MobileFarmAI-win.exe`. If Windows shows "Windows protected your PC", click **More info**, then **Run anyway**. The installer isn't code-signed yet; you can check the download against the SHA-256 on its release.
-2. Open the app and sign in with Google or your email. If you signed up on [mobilefarm.ai](https://www.mobilefarm.ai/) and downloaded the app there, it signs in by itself the first time it opens: your browser opens for a moment to confirm it's you.
+2. Open the app. It signs in by itself the first time it opens (your browser opens for a moment to confirm it's you), or sign in with Google or your email.
 3. Plug in your phones:
    - **Android** (any brand): turn on USB debugging. Connect over USB or Wi-Fi. No root needed.
    - **iPhone and iPad** (on a Mac): tap **Trust**, turn on Developer Mode, and sign once with your own Apple developer account (the app walks you through it).
@@ -100,7 +97,7 @@ No. Android uses USB debugging, and iPhones use Developer Mode with your own App
 As many as your computer and USB hubs can handle. There is no per-phone fee.
 
 **Is there a Windows version?**
-Yes. [MobileFarmAI-win.exe](https://github.com/playense/mobilefarm.ai/releases/latest/download/MobileFarmAI-win.exe) runs on Windows 10 and 11 (64-bit) with Android phones. iPhones and iPads need a Mac to connect to (Apple's tools only run on macOS), and from there they show up on your PC too.
+Yes. [The Windows app](https://www.mobilefarm.ai/?get=windows) runs on Windows 10 and 11 (64-bit) with Android phones. iPhones and iPads need a Mac to connect to (Apple's tools only run on macOS), and from there they show up on your PC too.
 
 **Which AI models can drive the phones?**
 The built-in MF and MF Pro agents, your own API key for Claude, ChatGPT, Gemini, Grok, OpenRouter or Ollama, or an AI CLI installed on your computer.
