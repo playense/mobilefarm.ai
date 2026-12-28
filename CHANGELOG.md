@@ -1,6 +1,6 @@
 # What's new in MobileFarm AI
 
-Downloads for every version are on the [releases page](https://github.com/playense/mobilefarm.ai/releases). The app shows an **Update** button when a new version is out.
+Get the app at [mobilefarm.ai](https://www.mobilefarm.ai/) (free account). The app shows an **Update** button when a new version is out.
 
 ## 0.4.3 · December 29, 2026
 
