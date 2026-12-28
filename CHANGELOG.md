@@ -2,6 +2,22 @@
 
 Downloads for every version are on the [releases page](https://github.com/playense/mobilefarm.ai/releases). The app shows an **Update** button when a new version is out.
 
+## 0.4.2 · December 28, 2026
+
+**Your Macs and PCs as devices**
+- Show a computer's screen in MobileFarm: switch on **Share This Mac's Screen** (or **This PC's**) in the app's menu on that computer. It's off until you switch it on there, and it can't be switched on from anywhere else. On a Mac it asks for the Screen Recording permission once.
+- Control it from another computer: switch on **Allow Control** in the same menu (a Mac asks for the Accessibility permission). Click, drag, scroll and type in its large view. ⌘ and Ctrl swap between Mac and PC so shortcuts work, ⌘V / Ctrl+V types your clipboard there, and pressing Esc twice gives the keyboard back.
+- A bar at the top of the controlled computer shows who is controlling it, with a **Stop** button.
+- Agents can work on your computers too. Computers are numbered from 901: mention one in a chat (for example @901) or tick it, and MF or MF Pro operates it with the mouse and keyboard. "All phones" never includes computers. MCP apps get `list_computers`, `click`, `scroll`, `drag`, `move_mouse` and `press_keys`.
+
+**New layout**
+- The Phones tab is now **Devices**, with a new icon.
+- A chat opens as a panel beside the chat list. The large phone stays on the right, and both can be open at once.
+- Search and **+** (new chat or new bot) sit at the top of the chat list, and the search box has a filter (All, Unread, Bots).
+- A search window (⌘K) jumps to any chat, bot or device.
+- The top bar moves the window when you drag it. The window buttons sit closer to the corner.
+- Switching chats no longer makes the panels flicker or replay their animations.
+
 ## 0.4.1 · December 28, 2026
 
 **Sign-in**
