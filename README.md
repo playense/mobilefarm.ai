@@ -24,7 +24,7 @@
 
 <p align="center">
   <a href="https://github.com/playense/mobilefarm.ai/releases/latest"><img alt="Latest version" src="https://img.shields.io/github/v/release/playense/mobilefarm.ai?label=version&color=2f6fed"></a>
-  <img alt="macOS 12 or later" src="https://img.shields.io/badge/macOS-12%2B-111">
+  <img alt="macOS 13 or later" src="https://img.shields.io/badge/macOS-13%2B-111">
   <img alt="Apple silicon and Intel" src="https://img.shields.io/badge/Apple%20silicon%20%2B%20Intel-universal-111">
   <img alt="Windows 10 and 11, 64-bit" src="https://img.shields.io/badge/Windows-10%20%2F%2011%20(64--bit)-111">
   <a href="https://github.com/playense/mobilefarm.ai/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/playense/mobilefarm.ai/total?color=16a36a"></a>
@@ -47,7 +47,7 @@ This repository hosts the **official downloads and release notes**. The source c
 | | Mac | Windows |
 |---|---|---|
 | **Latest version** | [MobileFarmAI-mac.dmg](https://github.com/playense/mobilefarm.ai/releases/latest/download/MobileFarmAI-mac.dmg) | [MobileFarmAI-win.exe](https://github.com/playense/mobilefarm.ai/releases/latest/download/MobileFarmAI-win.exe) |
-| **Requirements** | macOS 12 Monterey or later, Apple silicon or Intel (one universal app) | Windows 10 or 11, 64-bit |
+| **Requirements** | macOS 13 Ventura or later, Apple silicon or Intel (one universal app) | Windows 10 or 11, 64-bit |
 | **Phones** | iPhone, iPad and Android | Android. iPhones and iPads plug into a Mac and show up on your PC too |
 | **Signed** | Developer ID signed and notarized by Apple | Not yet code-signed (see below) |
 | **Updates** | The app shows an **Update** button as soon as a new version is out | Same |
