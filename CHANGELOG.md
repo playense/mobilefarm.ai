@@ -2,6 +2,28 @@
 
 Downloads for every version are on the [releases page](https://github.com/playense/mobilefarm.ai/releases). The app shows an **Update** button when a new version is out.
 
+## 0.4.3 · December 29, 2026
+
+**Computers**
+- A computer opens in a window of its own, shaped like its screen, like Screen Sharing. Its toolbar has full screen, files, keep on top and a resolution menu (Native, 1440p, 1080p, 720p or a custom size).
+- Sharper and faster: on a PC the screen is captured and encoded by the graphics card (30 frames a second at full size for very little CPU), and on a Mac by a small built-in helper. The picture keeps up on slower connections by lowering its quality instead of lagging.
+- The computer's pointer is drawn by your viewer, so it moves without delay. While you control the computer, your own pointer takes its shape.
+- File transfer: switch on **Allow File Transfer** in the app's menu on that computer to browse its files, upload, download, rename and delete. Drop files on its screen to send them to its Downloads folder. Agents can use files on computers too (`list_files`, `pull_file`, `push_file`).
+- Add a computer from **What are you adding?** with step-by-step setup. The computer you're using shows as **This Mac** or **This PC**.
+- Changing the screen's shape reshapes its window (no black bars).
+
+**Phones**
+- A phone shows as **In use** when another program drives it through adb, such as a script or an AI agent running in a terminal.
+- A phone's actions show only while the pointer is on the phone, so the phone gets more room. In its own window they float beside the window.
+- A phone's own window keeps the phone's shape as you resize it, with no empty space beside it.
+- Each phone or computer reopens its window where you left it, at the same size.
+- Opening a phone or computer shows its picture at once.
+- **Log** shows a phone's own log (Android logcat or the iPhone system log). Agents can read it with `read_log`.
+
+**Chat**
+- Closing the chat slides it away smoothly.
+- The bot panel's close button works again in the app.
+
 ## 0.4.2 · December 28, 2026
 
 **Your Macs and PCs as devices**
