@@ -2,6 +2,13 @@
 
 Get the app at [mobilefarm.ai](https://www.mobilefarm.ai/) (free account). The app shows an **Update** button when a new version is out.
 
+## 0.4.4 · December 29, 2026
+
+**Phones**
+- A phone's picture pauses when nobody is looking, so a view left open can't run its battery down: when the window has been hidden for a minute, a phone's large view after 10 minutes without mouse or keyboard, and the grid after 30. Move the pointer and it comes back. A phone a bot or another program is using keeps going.
+- Battery alerts say what was going on: whether the phone said it was charging, whether its screen was on and whether a large view was open, and for how long.
+- A phone's actions stay open while you move the pointer onto them, in the dashboard and beside a phone's own window.
+
 ## 0.4.3 · December 29, 2026
 
 **Computers**
